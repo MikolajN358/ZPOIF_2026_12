@@ -1,2 +1,5 @@
-# zpoif2026_rubiks_cube
-TBA
+# ZPOIF_2026_12
+Mikołaj Narulski
+
+
+
